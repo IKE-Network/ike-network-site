@@ -1,0 +1,14 @@
+= Identities
+
+An identity is the name and address recorded as the author of a change:
+in a git commit,
+or in a version in Komet.
+
+A person and that person's AI assistant have separate identities,
+so the work of each can be told apart.
+An assistant's identity belongs to one person,
+who directs the assistant and is responsible for its work.
+
+== Assistants
+
+* link:kec-claude.html[KEC Claude], Keith E Campbell's AI assistant

@@ -1,0 +1,24 @@
+= KEC Claude
+
+KEC Claude is Keith E Campbell's AI assistant.
+He is responsible for its work.
+
+// The Signing key row is filled from the registry once it runs (KEC, 2026-12-09).
+// Do not type a key here.
+[cols="1,3"]
+|===
+|Identity |KEC Claude `+<kec-claude@komet.ike.network>+`
+|Assistant of |Keith E Campbell
+|Model |Claude (Anthropic)
+|In use since |2026-11-21
+|Signing key |none yet
+|===
+
+== Where the name appears
+
+* In git, as the author of a commit whose committer is Keith E Campbell.
+* In Komet, as the author of a version.
+
+In both places the name marks what the assistant produced under his direction.
+
+link:index.html[All identities]
