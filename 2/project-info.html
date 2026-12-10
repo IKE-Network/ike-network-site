@@ -140,6 +140,7 @@
 <ul class="nav nav-pills nav-stacked animate">
 <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
 <li><a href="brand.html"><i class="fas fa-file-alt"></i> Powered by IKE</a></li>
+<li><a href="dashboard.html"><i class="fas fa-file-alt"></i> IKE Dashboard</a></li>
 <li><a href="release-pipeline.html"><i class="fas fa-file-alt"></i> Release Pipeline</a></li>
 <li><a href="checkpoint-pipeline.html"><i class="fas fa-file-alt"></i> Checkpoint Pipeline</a></li>
 </ul>
@@ -160,6 +161,8 @@
 <ul class="nav nav-pills nav-stacked animate">
 <li><a href="doc-example/"><i class="fas fa-file-alt"></i> doc-example</a></li>
 <li><a href="hl7-ig-corpus-example/"><i class="fas fa-file-alt"></i> hl7-ig-corpus-example</a></li>
+<li><a href="ike-knowledge-provider/"><i class="fas fa-file-alt"></i> ike-knowledge-provider</a></li>
+<li><a href="ike-lease-plugin/"><i class="fas fa-file-alt"></i> ike-lease-plugin</a></li>
 <li><a href="ike-network-site/"><i class="fas fa-file-alt"></i> ike-network-site</a></li>
 <li><a href="integration-tests-example/"><i class="fas fa-file-alt"></i> integration-tests-example</a></li>
 <li><a href="project-example/"><i class="fas fa-file-alt"></i> project-example</a></li>
@@ -178,6 +181,8 @@
 <li><a href="https://github.com/IKE-Network/ike-starter-set"><i class="fas fa-file-alt"></i> ike-starter-set</a></li>
 <li><a href="https://github.com/IKE-Network/doc-example"><i class="fas fa-file-alt"></i> doc-example</a></li>
 <li><a href="https://github.com/IKE-Network/hl7-ig-corpus-example"><i class="fas fa-file-alt"></i> hl7-ig-corpus-example</a></li>
+<li><a href="https://github.com/IKE-Network/ike-knowledge-provider"><i class="fas fa-file-alt"></i> ike-knowledge-provider</a></li>
+<li><a href="https://github.com/IKE-Network/ike-lease-plugin"><i class="fas fa-file-alt"></i> ike-lease-plugin</a></li>
 <li><a href="https://github.com/IKE-Network/ike-network-site"><i class="fas fa-file-alt"></i> ike-network-site</a></li>
 <li><a href="https://github.com/IKE-Network/integration-tests-example"><i class="fas fa-file-alt"></i> integration-tests-example</a></li>
 <li><a href="https://github.com/IKE-Network/project-example"><i class="fas fa-file-alt"></i> project-example</a></li>
@@ -426,6 +431,11 @@ angular.module("sentry.site").constant("SITE_MENU", [
 	parents: [{ title: "IKE Network" }]
 },
 {
+	path: "dashboard.html",
+	title: "IKE Dashboard",
+	parents: [{ title: "IKE Network" }]
+},
+{
 	path: "release-pipeline.html",
 	title: "Release Pipeline",
 	parents: [{ title: "IKE Network" }]
@@ -483,6 +493,16 @@ angular.module("sentry.site").constant("SITE_MENU", [
 {
 	path: "hl7-ig-corpus-example/",
 	title: "hl7-ig-corpus-example",
+	parents: [{ title: "Examples" }]
+},
+{
+	path: "ike-knowledge-provider/",
+	title: "ike-knowledge-provider",
+	parents: [{ title: "Examples" }]
+},
+{
+	path: "ike-lease-plugin/",
+	title: "ike-lease-plugin",
 	parents: [{ title: "Examples" }]
 },
 {
@@ -553,6 +573,16 @@ angular.module("sentry.site").constant("SITE_MENU", [
 {
 	path: "https://github.com/IKE-Network/hl7-ig-corpus-example",
 	title: "hl7-ig-corpus-example",
+	parents: [{ title: "Source" }]
+},
+{
+	path: "https://github.com/IKE-Network/ike-knowledge-provider",
+	title: "ike-knowledge-provider",
+	parents: [{ title: "Source" }]
+},
+{
+	path: "https://github.com/IKE-Network/ike-lease-plugin",
+	title: "ike-lease-plugin",
 	parents: [{ title: "Source" }]
 },
 {

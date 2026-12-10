@@ -140,6 +140,7 @@
 <ul class="nav nav-pills nav-stacked animate">
 <li class="active"><a href="index.html" ng-click="hideSubItems = !hideSubItems"><i class="fas fa-home"></i> Home</a></li>
 <li><a href="brand.html"><i class="fas fa-file-alt"></i> Powered by IKE</a></li>
+<li><a href="dashboard.html"><i class="fas fa-file-alt"></i> IKE Dashboard</a></li>
 <li><a href="release-pipeline.html"><i class="fas fa-file-alt"></i> Release Pipeline</a></li>
 <li><a href="checkpoint-pipeline.html"><i class="fas fa-file-alt"></i> Checkpoint Pipeline</a></li>
 </ul>
@@ -160,6 +161,8 @@
 <ul class="nav nav-pills nav-stacked animate">
 <li><a href="doc-example/"><i class="fas fa-file-alt"></i> doc-example</a></li>
 <li><a href="hl7-ig-corpus-example/"><i class="fas fa-file-alt"></i> hl7-ig-corpus-example</a></li>
+<li><a href="ike-knowledge-provider/"><i class="fas fa-file-alt"></i> ike-knowledge-provider</a></li>
+<li><a href="ike-lease-plugin/"><i class="fas fa-file-alt"></i> ike-lease-plugin</a></li>
 <li><a href="ike-network-site/"><i class="fas fa-file-alt"></i> ike-network-site</a></li>
 <li><a href="integration-tests-example/"><i class="fas fa-file-alt"></i> integration-tests-example</a></li>
 <li><a href="project-example/"><i class="fas fa-file-alt"></i> project-example</a></li>
@@ -178,6 +181,8 @@
 <li><a href="https://github.com/IKE-Network/ike-starter-set"><i class="fas fa-file-alt"></i> ike-starter-set</a></li>
 <li><a href="https://github.com/IKE-Network/doc-example"><i class="fas fa-file-alt"></i> doc-example</a></li>
 <li><a href="https://github.com/IKE-Network/hl7-ig-corpus-example"><i class="fas fa-file-alt"></i> hl7-ig-corpus-example</a></li>
+<li><a href="https://github.com/IKE-Network/ike-knowledge-provider"><i class="fas fa-file-alt"></i> ike-knowledge-provider</a></li>
+<li><a href="https://github.com/IKE-Network/ike-lease-plugin"><i class="fas fa-file-alt"></i> ike-lease-plugin</a></li>
 <li><a href="https://github.com/IKE-Network/ike-network-site"><i class="fas fa-file-alt"></i> ike-network-site</a></li>
 <li><a href="https://github.com/IKE-Network/integration-tests-example"><i class="fas fa-file-alt"></i> integration-tests-example</a></li>
 <li><a href="https://github.com/IKE-Network/project-example"><i class="fas fa-file-alt"></i> project-example</a></li>
@@ -206,6 +211,9 @@
 												</a>
 												<a class="list-group-item" href="brand.html">
 													<i class="fas fa-file-alt"></i>Powered by IKE
+												</a>
+												<a class="list-group-item" href="dashboard.html">
+													<i class="fas fa-file-alt"></i>IKE Dashboard
 												</a>
 												<a class="list-group-item" href="release-pipeline.html">
 													<i class="fas fa-file-alt"></i>Release Pipeline
@@ -244,6 +252,12 @@
 												</a>
 												<a class="list-group-item" href="hl7-ig-corpus-example/">
 													<i class="fas fa-file-alt"></i>hl7-ig-corpus-example
+												</a>
+												<a class="list-group-item" href="ike-knowledge-provider/">
+													<i class="fas fa-file-alt"></i>ike-knowledge-provider
+												</a>
+												<a class="list-group-item" href="ike-lease-plugin/">
+													<i class="fas fa-file-alt"></i>ike-lease-plugin
 												</a>
 												<a class="list-group-item" href="ike-network-site/">
 													<i class="fas fa-file-alt"></i>ike-network-site
@@ -287,6 +301,12 @@
 												</a>
 												<a class="list-group-item" href="https://github.com/IKE-Network/hl7-ig-corpus-example">
 													<i class="fas fa-file-alt"></i>hl7-ig-corpus-example
+												</a>
+												<a class="list-group-item" href="https://github.com/IKE-Network/ike-knowledge-provider">
+													<i class="fas fa-file-alt"></i>ike-knowledge-provider
+												</a>
+												<a class="list-group-item" href="https://github.com/IKE-Network/ike-lease-plugin">
+													<i class="fas fa-file-alt"></i>ike-lease-plugin
 												</a>
 												<a class="list-group-item" href="https://github.com/IKE-Network/ike-network-site">
 													<i class="fas fa-file-alt"></i>ike-network-site
@@ -364,7 +384,7 @@
   <tbody>
    <tr class="a">
     <td style="text-align: left;">Version</td>
-    <td>252</td>
+    <td>272</td>
    </tr>
    <tr class="b">
     <td style="text-align: left;">Site</td>
@@ -396,7 +416,7 @@
   <tbody>
    <tr class="a">
     <td style="text-align: left;">Version</td>
-    <td>107</td>
+    <td>129</td>
    </tr>
    <tr class="b">
     <td style="text-align: left;">Site</td>
@@ -430,7 +450,7 @@
   <tbody>
    <tr class="a">
     <td style="text-align: left;">Version</td>
-    <td>12</td>
+    <td>15</td>
    </tr>
    <tr class="b">
     <td style="text-align: left;">Site</td>
@@ -472,7 +492,7 @@
   <tbody>
    <tr class="a">
     <td style="text-align: left;">Version</td>
-    <td>175</td>
+    <td>212</td>
    </tr>
    <tr class="b">
     <td style="text-align: left;">Site</td>
@@ -495,12 +515,12 @@
 </div>
 <div>
  <h2 id="ike-starter-set"><a href="#ike-starter-set"></a><a id="ike-starter-set"></a>Ike Starter Set</h2>
- <p>IkeFoundation starter set: the ledger-form content set for Ike. The source is an append-only version ledger (declared stamps, birth-FQN identity); building replays the ledger; the released artifact is a change set. Generated by ike:starter-set-create; the SOP is the dev-knowledge-set-sop topic family in ike-lab-documents.</p>
+ <p>IkeFoundation starter set: the ledger-form content set for Ike. The source is an append-only version ledger (declared stamps, birth-FQN identity); building replays the ledger; the released artifacts are the standalone protobufs published under this aggregator coordinate — unreasoned-pb (stated-only) and reasoned-pb (classified, inferred results baked in) — with the changeset classifier reserved for genuine deltas (ike-issues#933; delta doctrine ike-issues#844). Generated by ike:starter-set-create; the SOP is the dev-knowledge-set-sop topic family in ike-lab-documents.</p>
  <table class="bodyTable table table-striped table-hover" style="background: #FFFFFF">
   <tbody>
    <tr class="a">
     <td style="text-align: left;">Version</td>
-    <td>1-chronology-builder</td>
+    <td>1</td>
    </tr>
    <tr class="b">
     <td style="text-align: left;">Site</td>
@@ -517,6 +537,12 @@
   <ul>
    <li>ike-terms</li>
    <li>ike-bindings</li>
+   <li>ike-writer</li>
+   <li>ike-fixtures</li>
+   <li>ike-ucum</li>
+   <li>ike-model</li>
+   <li>ike-elm</li>
+   <li>ike-evaluate</li>
    <li>ike-changeset</li>
    <li>ike-doc</li>
    <li>ike-kb</li>
@@ -579,6 +605,53 @@
  </div>
 </div>
 <div>
+ <h2 id="ike-knowledge-provider"><a href="#ike-knowledge-provider"></a><a id="ike-knowledge-provider"></a>IKE Knowledge Provider</h2>
+ <p>Chronology-store implementation of the IKE knowledge-pipeline SPI: ServiceLoader providers for export, assembly, bindings, and verification, composing the engine’s capability libraries behind the stable IKE contract.</p>
+ <table class="bodyTable table table-striped table-hover" style="background: #FFFFFF">
+  <tbody>
+   <tr class="a">
+    <td style="text-align: left;">Version</td>
+    <td>6</td>
+   </tr>
+   <tr class="b">
+    <td style="text-align: left;">Site</td>
+    <td><a href="https://ike.network/ike-knowledge-provider/">ike.network/ike-knowledge-provider</a><sup class="visible-print-inline">[28]</sup></td>
+   </tr>
+   <tr class="a">
+    <td style="text-align: left;">GitHub</td>
+    <td><a href="https://github.com/IKE-Network/ike-knowledge-provider" class="externalLink">IKE-Network/ike-knowledge-provider</a><sup class="visible-print-inline">[29]</sup></td>
+   </tr>
+  </tbody>
+ </table>
+</div>
+<div>
+ <h2 id="ike-working-set-leases"><a href="#ike-working-set-leases"></a><a id="ike-working-set-leases"></a>IKE Working-Set Leases</h2>
+ <p>Single-writer working-set leases across Syncthing-paired machines: the protocol and materializer core (a plain-Java library the ws: goals can consume), and the IntelliJ enforcement plugin that hosts it at the open gesture. Split per IKE-Network/ike-issues#1067.</p>
+ <table class="bodyTable table table-striped table-hover" style="background: #FFFFFF">
+  <tbody>
+   <tr class="a">
+    <td style="text-align: left;">Version</td>
+    <td>5</td>
+   </tr>
+   <tr class="b">
+    <td style="text-align: left;">Site</td>
+    <td><a href="https://ike.network/ike-lease-plugin/">ike.network/ike-lease-plugin</a><sup class="visible-print-inline">[30]</sup></td>
+   </tr>
+   <tr class="a">
+    <td style="text-align: left;">GitHub</td>
+    <td><a href="https://github.com/IKE-Network/ike-lease-plugin" class="externalLink">IKE-Network/ike-lease-plugin</a><sup class="visible-print-inline">[31]</sup></td>
+   </tr>
+  </tbody>
+ </table>
+ <div>
+  <h4 id="modules_6"><a href="#modules_6"></a><a id="modules-6"></a>Modules</h4>
+  <ul>
+   <li>ike-lease-core</li>
+   <li>ike-lease-plugin</li>
+  </ul>
+ </div>
+</div>
+<div>
  <h2 id="ike-network_2"><a href="#ike-network_2"></a><a id="ike-network"></a>IKE Network</h2>
  <p>Organization landing page for IKE Network projects.</p>
  <table class="bodyTable table table-striped table-hover" style="background: #FFFFFF">
@@ -589,11 +662,11 @@
    </tr>
    <tr class="b">
     <td style="text-align: left;">Site</td>
-    <td><a href="https://ike.network/ike-network-site/">ike.network/ike-network-site</a><sup class="visible-print-inline">[28]</sup></td>
+    <td><a href="https://ike.network/ike-network-site/">ike.network/ike-network-site</a><sup class="visible-print-inline">[32]</sup></td>
    </tr>
    <tr class="a">
     <td style="text-align: left;">GitHub</td>
-    <td><a href="https://github.com/IKE-Network/ike-network-site" class="externalLink">IKE-Network/ike-network-site</a><sup class="visible-print-inline">[29]</sup></td>
+    <td><a href="https://github.com/IKE-Network/ike-network-site" class="externalLink">IKE-Network/ike-network-site</a><sup class="visible-print-inline">[33]</sup></td>
    </tr>
   </tbody>
  </table>
@@ -609,11 +682,11 @@
    </tr>
    <tr class="b">
     <td style="text-align: left;">Site</td>
-    <td><a href="https://ike.network/integration-tests-example/">ike.network/integration-tests-example</a><sup class="visible-print-inline">[30]</sup></td>
+    <td><a href="https://ike.network/integration-tests-example/">ike.network/integration-tests-example</a><sup class="visible-print-inline">[34]</sup></td>
    </tr>
    <tr class="a">
     <td style="text-align: left;">GitHub</td>
-    <td><a href="https://github.com/IKE-Network/integration-tests-example" class="externalLink">IKE-Network/integration-tests-example</a><sup class="visible-print-inline">[31]</sup></td>
+    <td><a href="https://github.com/IKE-Network/integration-tests-example" class="externalLink">IKE-Network/integration-tests-example</a><sup class="visible-print-inline">[35]</sup></td>
    </tr>
   </tbody>
  </table>
@@ -629,11 +702,11 @@
    </tr>
    <tr class="b">
     <td style="text-align: left;">Site</td>
-    <td><a href="https://ike.network/project-example/">ike.network/project-example</a><sup class="visible-print-inline">[32]</sup></td>
+    <td><a href="https://ike.network/project-example/">ike.network/project-example</a><sup class="visible-print-inline">[36]</sup></td>
    </tr>
    <tr class="a">
     <td style="text-align: left;">GitHub</td>
-    <td><a href="https://github.com/IKE-Network/project-example" class="externalLink">IKE-Network/project-example</a><sup class="visible-print-inline">[33]</sup></td>
+    <td><a href="https://github.com/IKE-Network/project-example" class="externalLink">IKE-Network/project-example</a><sup class="visible-print-inline">[37]</sup></td>
    </tr>
   </tbody>
  </table>
@@ -648,16 +721,16 @@
    </tr>
    <tr class="b">
     <td style="text-align: left;">Site</td>
-    <td><a href="https://ike.network/workspace-reactor-example/">ike.network/workspace-reactor-example</a><sup class="visible-print-inline">[34]</sup></td>
+    <td><a href="https://ike.network/workspace-reactor-example/">ike.network/workspace-reactor-example</a><sup class="visible-print-inline">[38]</sup></td>
    </tr>
    <tr class="a">
     <td style="text-align: left;">GitHub</td>
-    <td><a href="https://github.com/IKE-Network/workspace-reactor-example" class="externalLink">IKE-Network/workspace-reactor-example</a><sup class="visible-print-inline">[35]</sup></td>
+    <td><a href="https://github.com/IKE-Network/workspace-reactor-example" class="externalLink">IKE-Network/workspace-reactor-example</a><sup class="visible-print-inline">[39]</sup></td>
    </tr>
   </tbody>
  </table>
  <div>
-  <h4 id="modules_6"><a href="#modules_6"></a><a id="modules-6"></a>Modules</h4>
+  <h4 id="modules_7"><a href="#modules_7"></a><a id="modules-7"></a>Modules</h4>
   <ul>
    <li>doc-example</li>
    <li>project-example</li>
@@ -716,17 +789,21 @@
 								<li>[25] https://github.com/IKE-Network/doc-example</li>
 								<li>[26] https://ike.network/hl7-ig-corpus-example/</li>
 								<li>[27] https://github.com/IKE-Network/hl7-ig-corpus-example</li>
-								<li>[28] https://ike.network/ike-network-site/</li>
-								<li>[29] https://github.com/IKE-Network/ike-network-site</li>
-								<li>[30] https://ike.network/integration-tests-example/</li>
-								<li>[31] https://github.com/IKE-Network/integration-tests-example</li>
-								<li>[32] https://ike.network/project-example/</li>
-								<li>[33] https://github.com/IKE-Network/project-example</li>
-								<li>[34] https://ike.network/workspace-reactor-example/</li>
-								<li>[35] https://github.com/IKE-Network/workspace-reactor-example</li>
+								<li>[28] https://ike.network/ike-knowledge-provider/</li>
+								<li>[29] https://github.com/IKE-Network/ike-knowledge-provider</li>
+								<li>[30] https://ike.network/ike-lease-plugin/</li>
+								<li>[31] https://github.com/IKE-Network/ike-lease-plugin</li>
+								<li>[32] https://ike.network/ike-network-site/</li>
+								<li>[33] https://github.com/IKE-Network/ike-network-site</li>
+								<li>[34] https://ike.network/integration-tests-example/</li>
+								<li>[35] https://github.com/IKE-Network/integration-tests-example</li>
+								<li>[36] https://ike.network/project-example/</li>
+								<li>[37] https://github.com/IKE-Network/project-example</li>
+								<li>[38] https://ike.network/workspace-reactor-example/</li>
+								<li>[39] https://github.com/IKE-Network/workspace-reactor-example</li>
 								</ul>
 							</div>
-<div class="date">Date: <strong>2026-08-22 21:52:07 -0700</strong></div>
+<div class="date">Date: <strong>2026-10-26 14:04:41 -0700</strong></div>
 						</div>
 						</div>
 					</div>
@@ -858,6 +935,11 @@ angular.module("sentry.site").constant("SITE_MENU", [
 	parents: [{ title: "IKE Network" }]
 },
 {
+	path: "dashboard.html",
+	title: "IKE Dashboard",
+	parents: [{ title: "IKE Network" }]
+},
+{
 	path: "release-pipeline.html",
 	title: "Release Pipeline",
 	parents: [{ title: "IKE Network" }]
@@ -915,6 +997,16 @@ angular.module("sentry.site").constant("SITE_MENU", [
 {
 	path: "hl7-ig-corpus-example/",
 	title: "hl7-ig-corpus-example",
+	parents: [{ title: "Examples" }]
+},
+{
+	path: "ike-knowledge-provider/",
+	title: "ike-knowledge-provider",
+	parents: [{ title: "Examples" }]
+},
+{
+	path: "ike-lease-plugin/",
+	title: "ike-lease-plugin",
 	parents: [{ title: "Examples" }]
 },
 {
@@ -985,6 +1077,16 @@ angular.module("sentry.site").constant("SITE_MENU", [
 {
 	path: "https://github.com/IKE-Network/hl7-ig-corpus-example",
 	title: "hl7-ig-corpus-example",
+	parents: [{ title: "Source" }]
+},
+{
+	path: "https://github.com/IKE-Network/ike-knowledge-provider",
+	title: "ike-knowledge-provider",
+	parents: [{ title: "Source" }]
+},
+{
+	path: "https://github.com/IKE-Network/ike-lease-plugin",
+	title: "ike-lease-plugin",
 	parents: [{ title: "Source" }]
 },
 {
