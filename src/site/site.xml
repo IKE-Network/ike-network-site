@@ -96,6 +96,8 @@
                   href="https://ike.network/doc-example/"/>
             <item name="hl7-ig-corpus-example"
                   href="https://ike.network/hl7-ig-corpus-example/"/>
+            <item name="ike-desktop"
+                  href="https://ike.network/ike-desktop/"/>
             <item name="ike-knowledge-provider"
                   href="https://ike.network/ike-knowledge-provider/"/>
             <item name="ike-lease-plugin"
@@ -131,6 +133,8 @@
                   href="https://github.com/IKE-Network/doc-example"/>
             <item name="hl7-ig-corpus-example"
                   href="https://github.com/IKE-Network/hl7-ig-corpus-example"/>
+            <item name="ike-desktop"
+                  href="https://github.com/IKE-Network/ike-desktop"/>
             <item name="ike-knowledge-provider"
                   href="https://github.com/IKE-Network/ike-knowledge-provider"/>
             <item name="ike-lease-plugin"
