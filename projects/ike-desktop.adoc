@@ -2,10 +2,10 @@
 // Managed by ike:site-publish — do not edit manually.
 //
 // project-id: ike-desktop
-// project-version: 2
+// project-version: 3
 // project-url: https://ike.network/ike-desktop/
 // github-url: https://github.com/IKE-Network/ike-desktop
-// registered: 2026-12-12T01:37:42.854060Z
+// registered: 2026-12-12T02:53:43.652807Z
 
 = IKE Desktop
 
@@ -17,7 +17,7 @@ What every IKE desktop application has the same: the standard menus of its windo
 
 [cols="1,2",options="autowidth"]
 |===
-| Version | 2
+| Version | 3
 | Site | https://ike.network/ike-desktop/[ike.network/ike-desktop]
 | GitHub | https://github.com/IKE-Network/ike-desktop[IKE-Network/ike-desktop]
 |===
