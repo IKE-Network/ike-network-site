@@ -1,0 +1,26 @@
+// IKE Project Registration Fragment
+// Managed by ike:site-publish — do not edit manually.
+//
+// project-id: ike-user-guide
+// project-version: 1
+// project-url: https://ike.network/ike-user-guide/
+// github-url: https://github.com/IKE-Network/ike-user-guide
+// registered: 2026-12-13T23:59:24.450077Z
+
+= IKE User Guide
+
+User help for the IKE applications: one topic library and one
+        assembly per book, built as HTML and packed as Komet help books.
+
+[cols="1,2",options="autowidth"]
+|===
+| Version | 1
+| Site | https://ike.network/ike-user-guide/[ike.network/ike-user-guide]
+| GitHub | https://github.com/IKE-Network/ike-user-guide[IKE-Network/ike-user-guide]
+|===
+
+=== Modules
+
+* topics
+* using-komet
+* ike-dashboard
