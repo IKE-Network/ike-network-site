@@ -5,7 +5,7 @@
 // project-version: 2
 // project-url: https://ike.network/ike-user-guide/
 // github-url: https://github.com/IKE-Network/ike-user-guide
-// registered: 2026-12-14T03:34:08.903581Z
+// registered: 2026-12-14T03:43:31.784329Z
 
 = IKE User Guide
 
