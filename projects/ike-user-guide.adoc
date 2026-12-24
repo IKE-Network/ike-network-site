@@ -2,10 +2,10 @@
 // Managed by ike:site-publish — do not edit manually.
 //
 // project-id: ike-user-guide
-// project-version: 4
+// project-version: 5
 // project-url: https://ike.network/ike-user-guide/
 // github-url: https://github.com/IKE-Network/ike-user-guide
-// registered: 2026-12-23T17:37:43.691138Z
+// registered: 2026-12-24T16:34:33.593813Z
 
 = IKE User Guide
 
@@ -14,7 +14,7 @@ User help for the IKE applications: one topic library and one
 
 [cols="1,2",options="autowidth"]
 |===
-| Version | 4
+| Version | 5
 | Site | https://ike.network/ike-user-guide/[ike.network/ike-user-guide]
 | GitHub | https://github.com/IKE-Network/ike-user-guide[IKE-Network/ike-user-guide]
 |===
