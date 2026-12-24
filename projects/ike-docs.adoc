@@ -2,10 +2,10 @@
 // Managed by ike:site-publish — do not edit manually.
 //
 // project-id: ike-docs
-// project-version: 155
+// project-version: 156
 // project-url: https://ike.network/ike-docs/
 // github-url: https://github.com/IKE-Network/ike-docs
-// registered: 2026-12-13T19:35:27.848502Z
+// registered: 2026-12-24T05:19:54.540828Z
 
 = IKE Docs
 
@@ -20,7 +20,7 @@ Documentation plumbing for the IKE Network. Hosts the
 
 [cols="1,2",options="autowidth"]
 |===
-| Version | 155
+| Version | 156
 | Site | https://ike.network/ike-docs/[ike.network/ike-docs]
 | GitHub | https://github.com/IKE-Network/ike-docs[IKE-Network/ike-docs]
 |===
@@ -37,6 +37,7 @@ Documentation plumbing for the IKE Network. Hosts the
 * semantic-linebreak-core
 * asciidoctorj-api-jpms
 * asciidoctorj-java-jpms
+* typst-pdf-jpms
 * semantic-linebreak-asciidoctor
 * source-coloring-core
 * semantic-linebreak
